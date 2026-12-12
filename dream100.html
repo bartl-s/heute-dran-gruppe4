@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dream-100 · Heute dran</title>
+  <!-- Testseite für das Dream-100-Modul, bis Luca es in index.html einhängt.
+       Die Stile (Präfix d100-) können nach style.css wandern. -->
+  <style>
+    :root {
+      --d100-bg: #f6f5f2; --d100-flaeche: #fff; --d100-flaeche-2: #efede8; --d100-text: #1d1d1b;
+      --d100-leise: #66645e; --d100-linie: #dcd9d2; --d100-akzent: #2f5d50; --d100-akzent-text: #fff;
+      --d100-akzent-hell: #e3eee9; --d100-gold: #b7861a; --d100-rot: #b3261e; --d100-gruen: #2e7d32;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --d100-bg: #161715; --d100-flaeche: #1f201e; --d100-flaeche-2: #2a2b28; --d100-text: #ecebe6;
+        --d100-leise: #a6a49c; --d100-linie: #3a3b37; --d100-akzent: #7fb8a5; --d100-akzent-text: #10201b;
+        --d100-akzent-hell: #24352f; --d100-gold: #e0b34a; --d100-rot: #f08b82; --d100-gruen: #81c784; color-scheme: dark;
+      }
+    }
+    :root[data-theme="dark"] {
+      --d100-bg: #161715; --d100-flaeche: #1f201e; --d100-flaeche-2: #2a2b28; --d100-text: #ecebe6;
+      --d100-leise: #a6a49c; --d100-linie: #3a3b37; --d100-akzent: #7fb8a5; --d100-akzent-text: #10201b;
+      --d100-akzent-hell: #24352f; --d100-gold: #e0b34a; --d100-rot: #f08b82; --d100-gruen: #81c784; color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--d100-bg); color: var(--d100-text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+
+    .d100 h2 { font-size: 26px; margin: 0; }
+    .d100 h3 { font-size: 17px; margin: 0 0 10px; }
+    .d100 code { background: var(--d100-flaeche-2); padding: 1px 5px; border-radius: 4px; }
+    .d100-kopf { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+    .d100-zaehler { border: 1px solid var(--d100-linie); background: var(--d100-flaeche); border-radius: 10px; padding: 6px 12px; color: var(--d100-leise); font-size: 14px; }
+    .d100-zaehler strong { color: var(--d100-text); font-size: 18px; }
+    .d100-block { background: var(--d100-flaeche); border: 1px solid var(--d100-linie); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    .d100-blockkopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+    .d100-blockkopf h3 { margin: 0; }
+    .d100-leise { color: var(--d100-leise); font-size: 14px; }
+    .d100-fortschritt { height: 6px; background: var(--d100-flaeche-2); border-radius: 3px; overflow: hidden; margin-bottom: 12px; }
+    .d100-balken { height: 100%; width: 0; background: var(--d100-akzent); transition: width .3s; }
+    .d100-heute { display: grid; gap: 10px; }
+    .d100-karte { display: grid; grid-template-columns: 1fr auto; gap: 10px 16px; align-items: center; border: 1px solid var(--d100-linie); border-radius: 10px; padding: 12px 14px; }
+    .d100-erledigt { opacity: .55; }
+    .d100-erledigt .d100-name { text-decoration: line-through; }
+    .d100-name { font-weight: 600; font-size: 16px; }
+    .d100-etiketten { margin-top: 6px; }
+    .d100-etikett { background: var(--d100-akzent-hell); color: var(--d100-akzent); border-radius: 999px; padding: 1px 9px; font-size: 13px; }
+    .d100-kontakt { font-size: 13px; margin-top: 6px; }
+    .d100-kontakt a { color: var(--d100-akzent); margin-right: 12px; overflow-wrap: anywhere; }
+    .d100-kontakt .d100-tel { white-space: nowrap; }
+    .d100-knopf { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--d100-linie); background: var(--d100-flaeche); color: var(--d100-text); cursor: pointer; }
+    .d100-knopf:hover { background: var(--d100-flaeche-2); }
+    .d100-haupt { background: var(--d100-akzent); border-color: var(--d100-akzent); color: var(--d100-akzent-text); }
+    .d100-haupt:hover { background: var(--d100-akzent); filter: brightness(1.08); }
+    .d100-knopfreihe { display: flex; gap: 8px; flex-wrap: wrap; }
+    .d100 input, .d100 textarea { font: inherit; color: var(--d100-text); background: var(--d100-flaeche); border: 1px solid var(--d100-linie); border-radius: 8px; padding: 7px 10px; max-width: 100%; }
+    .d100 textarea { width: 100%; resize: vertical; }
+    .d100 :focus-visible { outline: 2px solid var(--d100-akzent); outline-offset: 2px; }
+    .d100-liste { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow: auto; }
+    .d100-zeile { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--d100-linie); }
+    .d100-zeile:last-child { border-bottom: none; }
+    .d100-stern { background: none; border: none; font-size: 20px; line-height: 1; cursor: pointer; color: var(--d100-linie); padding: 0 4px; }
+    .d100-stern[aria-pressed="true"] { color: var(--d100-gold); }
+    .d100-status { font-size: 13px; color: var(--d100-leise); }
+    .d100-status-gewonnen { color: var(--d100-gruen); }
+    .d100-status-verloren { color: var(--d100-rot); }
+    .d100-reiter { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--d100-linie); margin-bottom: 12px; }
+    .d100-reiter button { font: inherit; background: none; border: none; border-bottom: 2px solid transparent; padding: 8px 12px; cursor: pointer; color: var(--d100-leise); }
+    .d100-reiter button[aria-selected="true"] { color: var(--d100-text); border-bottom-color: var(--d100-akzent); font-weight: 600; }
+    .d100-inhalt { display: grid; gap: 10px; }
+    .d100-inhalt[hidden] { display: none; }
+    .d100-inhalt p { margin: 0; }
+    .d100-haken { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+    .d100-felder { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+    .d100-felder label { display: grid; gap: 3px; font-size: 13px; color: var(--d100-leise); }
+    .d100-breit { grid-column: 1 / -1; }
+    .d100-meldung { min-height: 1.2em; font-size: 14px; }
+    .d100-fehler { color: var(--d100-rot); }
+    .d100-vorschau:not(:empty) { border: 1px solid var(--d100-linie); border-radius: 8px; padding: 10px 12px; display: grid; gap: 6px; font-size: 14px; }
+    .d100-vorschau ul { margin: 0; padding-left: 18px; max-height: 160px; overflow: auto; color: var(--d100-leise); }
+    .d100-leer { color: var(--d100-leise); text-align: center; padding: 14px 8px; margin: 0; }
+    .d100-toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--d100-text); color: var(--d100-bg); padding: 9px 16px; border-radius: 8px; font-size: 14px; display: flex; gap: 12px; align-items: center; max-width: calc(100% - 32px); }
+    .d100-toast[hidden] { display: none; }
+    .d100-toast button { background: none; border: none; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+    @media (max-width: 600px) { .d100-karte { grid-template-columns: 1fr; } .d100-knoepfe .d100-knopf { width: 100%; } }
+  </style>
+</head>
+<body>
+  <main id="dream100"></main>
+  <script type="module">
+    import { dream100Ansicht } from './src/dream100.js';
+    dream100Ansicht(document.getElementById('dream100'), {
+      testdatenUrl: './testdaten/kontakte.json',
+      testdatenReferenz: '2026-12-01',
+    });
+  </script>
+</body>
+</html>

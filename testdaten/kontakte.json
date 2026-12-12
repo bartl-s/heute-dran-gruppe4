@@ -1,0 +1,1521 @@
+{
+  "kontakte": [
+    {
+      "id": "431c72fa-01ea-4c86-8c0d-a8c8101375b8",
+      "name": "Lena Brunner",
+      "firma": "Alpenblick Treuhand AG",
+      "position": "Marketingleitung",
+      "email": "lena.brunner@alpenblick-treuhand-ag.example",
+      "telefon": "+41 00 555 10 62",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-10-26",
+      "verlauf": []
+    },
+    {
+      "id": "5e13e466-ed7a-424c-9353-19809ea02aae",
+      "name": "Marco Keller",
+      "firma": "Nordlicht IT GmbH",
+      "position": "COO",
+      "email": "marco.keller@nordlicht-it-gmbh.example",
+      "telefon": "+41 00 555 11 43",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "aktiv",
+      "schritt": 1,
+      "faellig": "2026-11-30",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-27",
+      "verlauf": [
+        {
+          "datum": "2026-11-29",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "dec0a1fb-ed6e-4589-b810-0ef56e3c2ab0",
+      "name": "Sabine Müller",
+      "firma": "Kessler Maschinenbau AG",
+      "position": "Marketingleitung",
+      "email": "sabine.mueller@kessler-maschinenbau-ag.example",
+      "telefon": "+41 00 555 12 90",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 2,
+      "faellig": "2026-12-01",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-25",
+      "verlauf": [
+        {
+          "datum": "2026-11-29",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "4facaba5-66bd-4503-93b1-4f2cd38735b4",
+      "name": "Jonas Huber",
+      "firma": "Rheintal Logistik AG",
+      "position": "Office Management",
+      "email": "jonas.huber@rheintal-logistik-ag.example",
+      "telefon": "+41 00 555 13 31",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-04",
+      "verlauf": []
+    },
+    {
+      "id": "9fed1718-0582-4530-b3c2-11d487231bea",
+      "name": "Petra Steiner",
+      "firma": "Funkelwerk Agentur GmbH",
+      "position": "COO",
+      "email": "petra.steiner@funkelwerk-agentur-gmbh.example",
+      "telefon": "+41 00 555 14 21",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 4,
+      "faellig": "2026-11-28",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-22",
+      "verlauf": [
+        {
+          "datum": "2026-11-25",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-26",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-27",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-27",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "c75d3e8c-6e82-4bf0-b3f4-42f42c10c134",
+      "name": "Stefan Baumann",
+      "firma": "Seeblick Hotels AG",
+      "position": "COO",
+      "email": "stefan.baumann@seeblick-hotels-ag.example",
+      "telefon": "+41 00 555 15 78",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "verloren",
+      "schritt": 3,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-19",
+      "verlauf": [
+        {
+          "datum": "2026-11-19",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-20",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 3,
+          "ergebnis": "absage",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "66209314-997f-4d80-af7f-4ce0e0295e08",
+      "name": "Nadine Graf",
+      "firma": "Stadtgrund Immobilien AG",
+      "position": "Office Management",
+      "email": "nadine.graf@stadtgrund-immobilien-ag.example",
+      "telefon": "+41 00 555 16 43",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-10-07",
+      "verlauf": []
+    },
+    {
+      "id": "bcd2e853-e664-40ad-9efe-fb8dbca1579c",
+      "name": "Reto Frei",
+      "firma": "Brunnhof Gastro GmbH",
+      "position": "Leitung Einkauf",
+      "email": "reto.frei@brunnhof-gastro-gmbh.example",
+      "telefon": "+41 00 555 17 86",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-13",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-09",
+      "verlauf": [
+        {
+          "datum": "2026-11-12",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-13",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-14",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-14",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-15",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-15",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "f73c5aa6-0c7b-40ca-8058-a2012552d0df",
+      "name": "Julia Jäger",
+      "firma": "Fernweh Reisen AG",
+      "position": "Geschäftsführer/in",
+      "email": "julia.jaeger@fernweh-reisen-ag.example",
+      "telefon": "+41 00 555 18 65",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-24",
+      "verlauf": []
+    },
+    {
+      "id": "7ff59030-a266-41c9-b1c7-35bf7049215f",
+      "name": "Thomas Moser",
+      "firma": "Kraftfeld Energie AG",
+      "position": "Leitung Einkauf",
+      "email": "thomas.moser@kraftfeld-energie-ag.example",
+      "telefon": "+41 00 555 19 64",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-01",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-10-29",
+      "verlauf": [
+        {
+          "datum": "2026-10-31",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-01",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-02",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-02",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-03",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-03",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "073e4a91-a694-4559-bccc-7a7039cc361e",
+      "name": "Miriam Widmer",
+      "firma": "Pixelpost Medien GmbH",
+      "position": "Leitung Vertrieb",
+      "email": "miriam.widmer@pixelpost-medien-gmbh.example",
+      "telefon": "+41 00 555 20 16",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-10-28",
+      "verlauf": []
+    },
+    {
+      "id": "ba95f78e-c536-4926-9763-eb1c8389f8c5",
+      "name": "Daniel Lehmann",
+      "firma": "Grünzeit Gartenbau GmbH",
+      "position": "CFO",
+      "email": "daniel.lehmann@gruenzeit-gartenbau-gmbh.example",
+      "telefon": "+41 00 555 21 48",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-06",
+      "verlauf": []
+    },
+    {
+      "id": "7563b5b7-6cad-4eeb-bb48-47d5411666a4",
+      "name": "Corinne Schmid",
+      "firma": "Medicura Praxisgruppe AG",
+      "position": "Inhaber/in",
+      "email": "corinne.schmid@medicura-praxisgruppe-ag.example",
+      "telefon": "+41 00 555 22 38",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 4,
+      "faellig": "2026-11-25",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-21",
+      "verlauf": [
+        {
+          "datum": "2026-11-22",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "d9623e87-5f2b-44bf-a365-dde7ddbe192f",
+      "name": "Lukas Zimmermann",
+      "firma": "Bauwerk Ost AG",
+      "position": "Office Management",
+      "email": "lukas.zimmermann@bauwerk-ost-ag.example",
+      "telefon": "+41 00 555 23 85",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 0,
+      "faellig": "2026-12-14",
+      "dream100": true,
+      "notiz": "Termin für Erstgespräch vereinbart.",
+      "erstellt": "2026-11-27",
+      "verlauf": [
+        {
+          "datum": "2026-11-29",
+          "schritt": 0,
+          "ergebnis": "termin",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "9e0248b2-b84d-4127-9700-fb0a6e1b675a",
+      "name": "Sandra Fischer",
+      "firma": "Zahlenwerk Treuhand GmbH",
+      "position": "Leitung Einkauf",
+      "email": "sandra.fischer@zahlenwerk-treuhand-gmbh.example",
+      "telefon": "+41 00 555 24 96",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-10-23",
+      "verlauf": []
+    },
+    {
+      "id": "1529ff6b-0ce0-486d-a7fd-6f205d5a2b17",
+      "name": "Fabian Gerber",
+      "firma": "Cloudwiese Software AG",
+      "position": "Inhaber/in",
+      "email": "fabian.gerber@cloudwiese-software-ag.example",
+      "telefon": "+41 00 555 25 98",
+      "linkedin": "",
+      "quelle": "Messe",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-20",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-18",
+      "verlauf": [
+        {
+          "datum": "2026-11-19",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-20",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "82dba399-a275-4209-8d8c-bf07512cdc7f",
+      "name": "Eva Sutter",
+      "firma": "Präzisa Feinmechanik AG",
+      "position": "Geschäftsführer/in",
+      "email": "eva.sutter@praezisa-feinmechanik-ag.example",
+      "telefon": "+41 00 555 26 14",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-07",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-05",
+      "verlauf": [
+        {
+          "datum": "2026-11-06",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-07",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-08",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-08",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-09",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-09",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "d1b0aaeb-21f2-4b7b-a8b3-eeee787e48b0",
+      "name": "Simon Meier",
+      "firma": "Transalpin Spedition AG",
+      "position": "Projektleitung",
+      "email": "simon.meier@transalpin-spedition-ag.example",
+      "telefon": "+41 00 555 27 37",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "pausiert",
+      "schritt": 5,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "Bewusst geparkt, meldet sich nach dem Umbau.",
+      "erstellt": "2026-11-16",
+      "verlauf": [
+        {
+          "datum": "2026-11-18",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-19",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-20",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-20",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "8476845c-5b83-4639-8d03-8d04d73e5ac6",
+      "name": "Andrea Bühler",
+      "firma": "Wortschatz Kommunikation GmbH",
+      "position": "Geschäftsführer/in",
+      "email": "andrea.buehler@wortschatz-kommunikation-gmbh.example",
+      "telefon": "+41 00 555 28 71",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "gewonnen",
+      "schritt": 1,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-29",
+      "verlauf": [
+        {
+          "datum": "2026-11-29",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 1,
+          "ergebnis": "gekauft",
+          "notiz": "",
+          "betrag": 2900
+        }
+      ],
+      "umsatz": 2900
+    },
+    {
+      "id": "6575a724-f2fc-49fa-a246-3da066540c76",
+      "name": "Patrick Roth",
+      "firma": "Bergquelle Getränke AG",
+      "position": "Marketingleitung",
+      "email": "patrick.roth@bergquelle-getraenke-ag.example",
+      "telefon": "+41 00 555 29 25",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "neu",
+      "schritt": 0,
+      "faellig": "",
+      "dream100": true,
+      "notiz": "",
+      "erstellt": "2026-11-09",
+      "verlauf": []
+    },
+    {
+      "id": "0e0de383-9c30-49fb-bf15-ac195d503186",
+      "name": "Claudia Kunz",
+      "firma": "Wohnwert Verwaltung AG",
+      "position": "Leitung Einkauf",
+      "email": "claudia.kunz@wohnwert-verwaltung-ag.example",
+      "telefon": "+41 00 555 30 59",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-27",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-22",
+      "verlauf": [
+        {
+          "datum": "2026-11-26",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-27",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-28",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-28",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "f8079895-cc2e-45b8-864e-07e330da42e1",
+      "name": "Martin Hofer",
+      "firma": "Ofenfrisch Bäckerei GmbH",
+      "position": "Office Management",
+      "email": "martin.hofer@ofenfrisch-baeckerei-gmbh.example",
+      "telefon": "+41 00 555 31 84",
+      "linkedin": "",
+      "quelle": "Messe",
+      "status": "aktiv",
+      "schritt": 1,
+      "faellig": "2026-12-01",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-26",
+      "verlauf": [
+        {
+          "datum": "2026-11-30",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "3f9e1e2b-9e91-4cd2-b60b-ccf2c1d701b6",
+      "name": "Selina Wyss",
+      "firma": "Lernpfad Akademie GmbH",
+      "position": "Leitung Vertrieb",
+      "email": "selina.wyss@lernpfad-akademie-gmbh.example",
+      "telefon": "+41 00 555 32 33",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 3,
+      "faellig": "2026-11-29",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-26",
+      "verlauf": [
+        {
+          "datum": "2026-11-27",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-28",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "4e237b4b-91d1-4bda-96fd-0364cf983791",
+      "name": "Beat Marti",
+      "firma": "Sonnenhang Solar AG",
+      "position": "Projektleitung",
+      "email": "beat.marti@sonnenhang-solar-ag.example",
+      "telefon": "+41 00 555 33 42",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-22",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-16",
+      "verlauf": [
+        {
+          "datum": "2026-11-21",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "c0cbc1d3-e27e-42df-bf3c-c2997e12b0c5",
+      "name": "Katrin Egli",
+      "firma": "Datenhafen Systems AG",
+      "position": "Leitung Vertrieb",
+      "email": "katrin.egli@datenhafen-systems-ag.example",
+      "telefon": "+41 00 555 34 11",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "aktiv",
+      "schritt": 0,
+      "faellig": "2026-12-08",
+      "dream100": false,
+      "notiz": "Erreicht, will nach Budgetrunde nochmals reden.",
+      "erstellt": "2026-11-26",
+      "verlauf": [
+        {
+          "datum": "2026-11-27",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-28",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 3,
+          "ergebnis": "antwort",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "50603fe2-e3e8-46c0-82ef-79c766d26877",
+      "name": "Michael Studer",
+      "firma": "Velomotion GmbH",
+      "position": "CFO",
+      "email": "michael.studer@velomotion-gmbh.example",
+      "telefon": "+41 00 555 35 94",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 0,
+      "faellig": "2026-12-11",
+      "dream100": false,
+      "notiz": "Erreicht, will nach Budgetrunde nochmals reden.",
+      "erstellt": "2026-11-21",
+      "verlauf": [
+        {
+          "datum": "2026-11-26",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-27",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-28",
+          "schritt": 2,
+          "ergebnis": "antwort",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "e142e2a9-de5a-4458-aa4a-2a68b97aee56",
+      "name": "Leonie Kälin",
+      "firma": "Stoffwechsel Textil AG",
+      "position": "Inhaber/in",
+      "email": "leonie.kaelin@stoffwechsel-textil-ag.example",
+      "telefon": "+41 00 555 36 20",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-09",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-03",
+      "verlauf": [
+        {
+          "datum": "2026-11-08",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-09",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-10",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-10",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-11",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-11",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "fc743d5f-e0f0-4759-924f-9a78528d0920",
+      "name": "Urs Bucher",
+      "firma": "Lichtpunkt Elektro AG",
+      "position": "CFO",
+      "email": "urs.bucher@lichtpunkt-elektro-ag.example",
+      "telefon": "+41 00 555 37 73",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "aktiv",
+      "schritt": 5,
+      "faellig": "2026-11-27",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-24",
+      "verlauf": [
+        {
+          "datum": "2026-11-24",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-25",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-26",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-26",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-27",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "16753f7a-c04f-4edf-b405-e2b68b5e6156",
+      "name": "Tanja Lüthi",
+      "firma": "Feinschliff Druck GmbH",
+      "position": "CFO",
+      "email": "tanja.luethi@feinschliff-druck-gmbh.example",
+      "telefon": "+41 00 555 38 38",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "aktiv",
+      "schritt": 1,
+      "faellig": "2026-12-01",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-30",
+      "verlauf": [
+        {
+          "datum": "2026-11-30",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "acce1ffc-9f5d-401c-ad81-5200c6e278e7",
+      "name": "Florian Ammann",
+      "firma": "Klarsicht Beratung AG",
+      "position": "COO",
+      "email": "florian.ammann@klarsicht-beratung-ag.example",
+      "telefon": "+41 00 555 39 72",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-21",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-18",
+      "verlauf": [
+        {
+          "datum": "2026-11-20",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "6ba5bb0a-1025-4575-bcc9-d2eb665c50c0",
+      "name": "Nicole Wenger",
+      "firma": "Weitblick Consulting GmbH",
+      "position": "Inhaber/in",
+      "email": "nicole.wenger@weitblick-consulting-gmbh.example",
+      "telefon": "+41 00 555 40 29",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "verloren",
+      "schritt": 2,
+      "faellig": "",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-24",
+      "verlauf": [
+        {
+          "datum": "2026-11-28",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 2,
+          "ergebnis": "absage",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "ce345aef-bdf3-45fd-a350-af5964aeda57",
+      "name": "Adrian Suter",
+      "firma": "Talwind Fitness AG",
+      "position": "Inhaber/in",
+      "email": "adrian.suter@talwind-fitness-ag.example",
+      "telefon": "+41 00 555 41 38",
+      "linkedin": "",
+      "quelle": "Kaltakquise",
+      "status": "aktiv",
+      "schritt": 0,
+      "faellig": "2026-12-07",
+      "dream100": false,
+      "notiz": "Termin für Erstgespräch vereinbart.",
+      "erstellt": "2026-11-23",
+      "verlauf": [
+        {
+          "datum": "2026-11-28",
+          "schritt": 0,
+          "ergebnis": "termin",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "346ff8aa-330e-42d4-a596-8c5033f90fd9",
+      "name": "Manuela Weber",
+      "firma": "Zeitlos Möbel AG",
+      "position": "Geschäftsführer/in",
+      "email": "manuela.weber@zeitlos-moebel-ag.example",
+      "telefon": "+41 00 555 42 96",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-11",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-08",
+      "verlauf": [
+        {
+          "datum": "2026-11-10",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-11",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-12",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-12",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-13",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-13",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "d2b7b642-edaa-48f1-b879-98741c53bcc1",
+      "name": "Kevin Arnold",
+      "firma": "Hafenkran Industrie AG",
+      "position": "Inhaber/in",
+      "email": "kevin.arnold@hafenkran-industrie-ag.example",
+      "telefon": "+41 00 555 43 28",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "gewonnen",
+      "schritt": 3,
+      "faellig": "",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-25",
+      "verlauf": [
+        {
+          "datum": "2026-11-28",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 3,
+          "ergebnis": "gekauft",
+          "notiz": "",
+          "betrag": 1200
+        }
+      ],
+      "umsatz": 1200
+    },
+    {
+      "id": "ca29c0bd-7aa0-43e7-bfb8-a23acd026216",
+      "name": "Barbara Peter",
+      "firma": "Sternstunde Events GmbH",
+      "position": "Projektleitung",
+      "email": "barbara.peter@sternstunde-events-gmbh.example",
+      "telefon": "+41 00 555 44 81",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-21",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-20",
+      "verlauf": [
+        {
+          "datum": "2026-11-20",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "576c8a69-20d8-4ac3-bc60-95e4dd275afc",
+      "name": "Dominik Vogel",
+      "firma": "Quellwasser Labor AG",
+      "position": "Inhaber/in",
+      "email": "dominik.vogel@quellwasser-labor-ag.example",
+      "telefon": "+41 00 555 45 68",
+      "linkedin": "",
+      "quelle": "Messe",
+      "status": "aktiv",
+      "schritt": 2,
+      "faellig": "2026-11-22",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-18",
+      "verlauf": [
+        {
+          "datum": "2026-11-20",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-21",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "0bf5141a-19e7-4c8c-be9a-890084e1a368",
+      "name": "Yvonne Hess",
+      "firma": "Brückenbau Partner AG",
+      "position": "Inhaber/in",
+      "email": "yvonne.hess@brueckenbau-partner-ag.example",
+      "telefon": "+41 00 555 46 53",
+      "linkedin": "",
+      "quelle": "LinkedIn",
+      "status": "aktiv",
+      "schritt": 4,
+      "faellig": "2026-12-01",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-24",
+      "verlauf": [
+        {
+          "datum": "2026-11-28",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-29",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-30",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "e44de17e-b606-445a-bfc3-1fbc7787b9b3",
+      "name": "Roman Koch",
+      "firma": "Mosaik Personal AG",
+      "position": "Projektleitung",
+      "email": "roman.koch@mosaik-personal-ag.example",
+      "telefon": "+41 00 555 47 74",
+      "linkedin": "",
+      "quelle": "Messe",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-22",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-21",
+      "verlauf": [
+        {
+          "datum": "2026-11-21",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-22",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-23",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-24",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "b27e379e-61ee-4222-9b98-ff458b999d33",
+      "name": "Jasmin Schneider",
+      "firma": "Wanderlust Outdoor GmbH",
+      "position": "Inhaber/in",
+      "email": "jasmin.schneider@wanderlust-outdoor-gmbh.example",
+      "telefon": "+41 00 555 48 20",
+      "linkedin": "",
+      "quelle": "Empfehlung",
+      "status": "pausiert",
+      "schritt": 2,
+      "faellig": "",
+      "dream100": false,
+      "notiz": "Bewusst geparkt, meldet sich nach dem Umbau.",
+      "erstellt": "2026-11-23",
+      "verlauf": [
+        {
+          "datum": "2026-11-24",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-25",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "id": "cf3d7218-bc54-4805-9114-301b8a713f26",
+      "name": "Oliver Bachmann",
+      "firma": "Fundament Versicherung AG",
+      "position": "Marketingleitung",
+      "email": "oliver.bachmann@fundament-versicherung-ag.example",
+      "telefon": "+41 00 555 49 68",
+      "linkedin": "",
+      "quelle": "Website-Anfrage",
+      "status": "aktiv",
+      "schritt": 6,
+      "faellig": "2026-12-10",
+      "dream100": false,
+      "notiz": "",
+      "erstellt": "2026-11-08",
+      "verlauf": [
+        {
+          "datum": "2026-11-09",
+          "schritt": 0,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-10",
+          "schritt": 1,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-11",
+          "schritt": 2,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-11",
+          "schritt": 3,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-12",
+          "schritt": 4,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        },
+        {
+          "datum": "2026-11-12",
+          "schritt": 5,
+          "ergebnis": "gesendet",
+          "notiz": ""
+        }
+      ]
+    }
+  ],
+  "reihe": [
+    {
+      "name": "Anruf",
+      "tageBisNaechster": 1
+    },
+    {
+      "name": "Anruf, 2. Versuch",
+      "tageBisNaechster": 1
+    },
+    {
+      "name": "Anruf, 3. Versuch: andere Uhrzeit probieren",
+      "tageBisNaechster": 0
+    },
+    {
+      "name": "WhatsApp schreiben",
+      "tageBisNaechster": 1
+    },
+    {
+      "name": "Anruf nach der WhatsApp",
+      "tageBisNaechster": 0
+    },
+    {
+      "name": "Sprachnachricht per WhatsApp",
+      "tageBisNaechster": 28
+    },
+    {
+      "name": "Wiedervorlage: Anruf",
+      "tageBisNaechster": 28
+    }
+  ],
+  "einstellungen": {
+    "dream100ProTag": 5
+  }
+}

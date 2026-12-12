@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>Folie</title>
+<style>
+  :root { --bg: #f6f5f2; --text: #1d1d1b; --leise: #66645e; --linie: #dcd9d2; --akzent: #2f5d50; --akzent-hell: #e3eee9; --weiss: #fff; color-scheme: light; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, sans-serif; }
+  .folie { position: relative; width: 1920px; height: 1080px; padding: 90px 120px 80px; display: flex; flex-direction: column; }
+  .marke { color: var(--akzent); font-weight: 700; font-size: 26px; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 14px; }
+  h1 { font-size: 68px; line-height: 1.1; margin: 0 0 50px; letter-spacing: -.01em; }
+  .fusszeile { position: absolute; left: 120px; right: 120px; bottom: 40px; display: flex; justify-content: space-between; color: var(--leise); font-size: 22px; }
+  .fortschritt { position: absolute; left: 0; top: 0; height: 10px; background: var(--akzent); }
+
+  .titel { justify-content: center; background: var(--akzent); color: #fff; }
+  .titel h1 { font-size: 104px; margin-bottom: 24px; }
+  .titel .unter { font-size: 44px; opacity: .9; margin: 0; }
+  .titel .fuss { position: absolute; bottom: 80px; font-size: 28px; opacity: .8; }
+
+  .punkte { display: grid; gap: 26px; }
+  .punkt { display: grid; grid-template-columns: 64px 1fr; gap: 28px; align-items: center; background: var(--weiss); border: 1px solid var(--linie); border-radius: 18px; padding: 26px 32px; }
+  .nr { width: 64px; height: 64px; border-radius: 50%; background: var(--akzent); color: #fff; font-size: 32px; font-weight: 700; display: grid; place-items: center; }
+  .punkt strong { display: block; font-size: 38px; }
+  .punkt span { font-size: 30px; color: var(--leise); }
+
+  .spalten { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .spalte { background: var(--weiss); border: 1px solid var(--linie); border-radius: 18px; padding: 36px 40px; }
+  .spalte h2 { font-size: 40px; margin: 0 0 22px; color: var(--akzent); }
+  .spalte ul { margin: 0; padding-left: 34px; font-size: 32px; line-height: 1.45; }
+  .spalte li { margin-bottom: 12px; }
+
+  .zahlen { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; margin-bottom: 50px; }
+  .zahl { background: var(--weiss); border: 1px solid var(--linie); border-radius: 18px; padding: 34px 24px; text-align: center; }
+  .zahl b { display: block; font-size: 96px; color: var(--akzent); line-height: 1; margin-bottom: 14px; }
+  .zahl span { font-size: 28px; color: var(--leise); }
+
+  .notiz { margin-top: auto; background: var(--akzent-hell); color: var(--akzent); border-radius: 14px; padding: 24px 32px; font-size: 32px; font-weight: 600; }
+
+  .bildrahmen { flex: 1; display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
+  .bildrahmen img { border-radius: 16px; box-shadow: 0 10px 40px rgba(0,0,0,.12); border: 1px solid var(--linie); }
+  .bildzeile { display: flex; gap: 40px; justify-content: center; align-items: flex-start; margin-bottom: 30px; }
+  .bildzeile figure { margin: 0; text-align: center; }
+  .bildzeile .ausschnitt { overflow: hidden; border-radius: 16px; border: 1px solid var(--linie); box-shadow: 0 10px 40px rgba(0,0,0,.12); background: var(--bg); }
+  .bildzeile img { display: block; width: 760px; }
+  .bildzeile figcaption { font-size: 28px; color: var(--leise); margin-top: 16px; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 34px; background: var(--weiss); border-radius: 18px; overflow: hidden; border: 1px solid var(--linie); margin-bottom: 40px; }
+  th { background: var(--akzent); color: #fff; text-align: left; padding: 20px 32px; font-size: 32px; }
+  td { padding: 18px 32px; border-top: 1px solid var(--linie); font-family: Consolas, monospace; font-size: 32px; }
+  td:first-child { color: var(--leise); }
+
+  .prkarte { align-self: flex-start; background: var(--weiss); border: 1px solid var(--linie); border-left: 14px solid var(--akzent); border-radius: 18px; padding: 44px 56px; margin-bottom: 50px; }
+  .prkarte .klein { font-size: 30px; color: var(--akzent); font-weight: 700; }
+  .prkarte .gross { font-size: 56px; font-weight: 700; margin: 10px 0 14px; }
+  .prkarte code { font-size: 30px; color: var(--leise); }
+</style>
+</head>
+<body>
+<div id="folie"></div>
+<script src="drehbuch.js"></script>
+<script>
+  const n = Number(new URLSearchParams(location.search).get('n') || 0);
+  const f = FOLIEN[n];
+  const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const el = document.getElementById('folie');
+  let html = '';
+  if (f.art === 'titel') {
+    html = '<section class="folie titel"><h1>' + esc(f.titel) + '</h1><p class="unter">' + esc(f.unter) + '</p><div class="fuss">' + esc(f.fuss) + '</div></section>';
+  } else {
+    html = '<section class="folie"><div class="fortschritt" style="width:' + (100 * n / (FOLIEN.length - 1)) + '%"></div>'
+      + '<p class="marke">' + esc(f.marke) + '</p><h1>' + esc(f.titel) + '</h1>';
+    if (f.punkte) html += '<div class="punkte">' + f.punkte.map((p, i) => '<div class="punkt"><div class="nr">' + (i + 1) + '</div><div><strong>' + esc(p[0]) + '</strong><span>' + esc(p[1]) + '</span></div></div>').join('') + '</div>';
+    if (f.spalten) html += '<div class="spalten">' + f.spalten.map((s) => '<div class="spalte"><h2>' + esc(s[0]) + '</h2><ul>' + s[1].map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul></div>').join('') + '</div>';
+    if (f.zahlen) html += '<div class="zahlen">' + f.zahlen.map((z) => '<div class="zahl"><b>' + esc(z[0]) + '</b><span>' + esc(z[1]) + '</span></div>').join('') + '</div>';
+    if (f.tabelle) html += '<table><tr>' + f.tabelle[0].map((h) => '<th>' + esc(h) + '</th>').join('') + '</tr>' + f.tabelle.slice(1).map((r) => '<tr>' + r.map((c) => '<td>' + esc(c) + '</td>').join('') + '</tr>').join('') + '</table>';
+    if (f.karte) html += '<div class="prkarte"><div class="klein">' + esc(f.karte[0]) + '</div><div class="gross">' + esc(f.karte[1]) + '</div><code>' + esc(f.karte[2]) + '</code></div>';
+    if (f.bild) html += '<div class="bildrahmen"><img src="' + f.bild + '" style="height:' + Math.min(f.bildHoehe, 720) + 'px"></div>';
+    if (f.bilder) html += '<div class="bildzeile">' + f.bilder.map((b) => '<figure><div class="ausschnitt" style="height:' + Math.round(b[2] * 0.76) + 'px"><img src="' + b[0] + '"></div><figcaption>' + esc(b[1]) + '</figcaption></figure>').join('') + '</div>';
+    if (f.notiz) html += '<div class="notiz">' + esc(f.notiz) + '</div>';
+    html += '<div class="fusszeile"><span>Heute-Ansicht · Heute dran</span><span>' + n + ' / ' + (FOLIEN.length - 1) + '</span></div></section>';
+  }
+  el.innerHTML = html;
+</script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aufnahme · Heute dran</title>
+  <!-- Nur für die Video-Screenshots: lädt die Testdaten (auf heute geschoben) und stellt eine Szene her.
+       Aufruf: aufnahme.html?szene=start | erreicht | erledigt | ki | fertig -->
+  <link rel="stylesheet" href="../../style.css">
+  <style>.hd-nav { position: static; } .hd-toast { transition: none; }</style>
+</head>
+<body>
+  <nav class="hd-nav" aria-label="Bereiche">
+    <a class="hd-marke" href="#heute">Heute dran</a>
+    <div class="hd-reiter">
+      <a href="#heute" data-reiter="heute">Heute</a>
+      <a href="#kontakte" data-reiter="kontakte">Kontakte &amp; Dream-100</a>
+    </div>
+  </nav>
+  <main>
+    <div id="ansicht-heute"></div>
+    <div id="ansicht-kontakte" hidden></div>
+  </main>
+  <script type="module">
+    import { speichern, laden } from '../../src/modell.js';
+    import { testdatenVerschieben } from '../../src/dream100.js';
+    import { starten, heuteDran, ergebnisEintragen } from '../../src/heute.js';
+
+    const szene = new URLSearchParams(location.search).get('szene') || 'start';
+    const roh = await (await fetch('../../testdaten/kontakte.json')).json();
+    speichern(testdatenVerschieben(roh, '2026-12-01'));
+
+    if (szene === 'fertig') {
+      // Alles abarbeiten, bis heute niemand mehr offen ist.
+      for (let i = 0; i < 60; i++) {
+        const d = laden();
+        const k = heuteDran(d).offen[0];
+        if (!k) break;
+        ergebnisEintragen(d, k.id, 'gesendet');
+        speichern(d);
+      }
+    }
+    if (szene === 'halb') {
+      const d = laden();
+      heuteDran(d).offen.slice(0, 7).forEach((k) => ergebnisEintragen(d, k.id, 'gesendet'));
+      speichern(d);
+    }
+
+    starten({ testdatenUrl: '../../testdaten/kontakte.json', testdatenReferenz: '2026-12-01' });
+    const erste = document.querySelector('.hd-karte');
+
+    if (szene === 'erreicht') {
+      erste.querySelector('[data-aktion="erreicht"]').click();
+      document.activeElement.blur();
+    }
+    if (szene === 'erledigt') {
+      erste.querySelector('[data-aktion="gesendet"]').click();
+    }
+    if (szene === 'ki') {
+      erste.querySelector('[data-aktion="ki"]').click();
+      const antwort = document.querySelector('.schleuse-antwort');
+      antwort.value = 'Hallo {{VORNAME}}, ich wollte kurz nachhaken: Passt dir diese Woche ein kurzes Telefonat, um zu schauen, ob das für {{FIRMA}} passt?';
+      antwort.dispatchEvent(new Event('input'));
+      document.activeElement.blur();
+    }
+  </script>
+</body>
+</html>

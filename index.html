@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <!-- Sicherheitsgurt: nur Code und Daten aus diesem Ordner, keine fremden Skripte, keine Verbindungen nach draußen. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heute dran</title>
+  <meta name="description" content="Das Follow-up-Tool, das dir jeden Morgen sagt, bei wem du heute nachfassen musst.">
+  <meta name="theme-color" content="#2f5d50">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5d50'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="hd-nav" aria-label="Bereiche">
+    <a class="hd-marke" href="#heute">Heute dran</a>
+    <div class="hd-reiter">
+      <a href="#heute" data-reiter="heute">Heute</a>
+      <a href="#kontakte" data-reiter="kontakte">Kontakte &amp; Dream-100</a>
+    </div>
+  </nav>
+
+  <main>
+    <div id="ansicht-heute"></div>
+    <div id="ansicht-kontakte" hidden></div>
+
+    <!-- Erscheint nach 2 Sekunden, falls die App nicht startet (z. B. per Doppelklick geöffnet, file://). Reines CSS. -->
+    <section class="hd-startfehler">
+      <h2>Die App braucht einen kleinen lokalen Server</h2>
+      <p>Browser laden JavaScript-Module nicht direkt aus einer Datei. So geht es:</p>
+      <ol>
+        <li>Terminal im Ordner <code>heute-dran</code> öffnen</li>
+        <li><code>python3 -m http.server 8000</code> (unter Windows: <code>python -m http.server 8000</code>)</li>
+        <li><a href="http://localhost:8000/">http://localhost:8000/</a> öffnen</li>
+      </ol>
+      <p>Deine Daten bleiben trotzdem nur auf deinem Gerät.</p>
+    </section>
+  </main>
+
+  <script type="module" src="src/start.js"></script>
+</body>
+</html>

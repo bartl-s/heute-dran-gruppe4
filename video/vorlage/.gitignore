@@ -1,0 +1,6 @@
+# Zwischendateien beim Bauen
+bilder/folie-*.png
+ton/
+teile/
+liste.txt
+*.mp4
